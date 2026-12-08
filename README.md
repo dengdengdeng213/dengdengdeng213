@@ -1,12 +1,12 @@
 ### 你好，我是邓斐 👋
 
-在做**数据分析 + AI 应用开发**，喜欢把「模型说的话」变成「能复算的数字」。
+在做**数据分析 + AI 应用开发**，喜欢把「模型说的话」变成「能复算的数字」，也喜欢把「一次性脚本」改造成能长期跑的东西。
 
 ---
 
-#### 🔧 主项目
+#### 🔧 项目一：AI 经营数据分析 Agent
 
-**[AI 经营数据分析 Agent](https://github.com/dengdengdeng213/coze-bi-agent)** · **[▶ 在线试用](https://www.coze.cn/store/agent/7710872083810680895?bot_id=true)**
+**[仓库](https://github.com/dengdengdeng213/coze-bi-agent)** · **[▶ 在线试用](https://www.coze.cn/store/agent/7710872083810680895?bot_id=true)**
 
 扣子（Coze）上的经营数据问答智能体：把 Excel/CSV 丢进去，用中文问「哪个品类卖得最好」「10 月为什么跌了」「出份月报」，拿到带口径、可回溯的结论。
 
@@ -15,14 +15,25 @@
 - **13 用例回归 + 脏数据压测**：12,240 行脏表清洗到 11,292 行，销售额 432,066.70 与真值一致（直接 CAST 会少算 43.9%）
 - **GitHub Actions** 双版本（Python 3.8 / 3.11）自测全绿
 
+#### 🛠 项目二：浏览器任务执行器
+
+**[仓库](https://github.com/dengdengdeng213/web-automation-toolkit)** · Node.js · Playwright-core · 1,281 行
+
+把一次性浏览器自动化脚本重构成能长期跑的执行器。
+
+- **可断点续跑**的任务状态机：进度落盘 + 退避重试，中断后从断点继续、已完成步骤不重跑
+- **浏览器自适配层**：自动定位本机 Edge/Chrome、绕开 profile 占用，免下载 Chromium
+- **滑块验证码交互**：canvas 像素匹配定位缺口（不依赖图像库）+ 人类化轨迹（先快后慢、过冲回拉）
+- **零依赖本地控制台**：node 内置 http + SSE 实时推送，`node src/server.mjs` 即可演示
+
 #### 🧰 技术栈
 
-`Python` · `SQLite` · `扣子工作流` · `数据清洗与指标口径设计` · `Git / GitHub Actions` · `提示词工程`
+`Python` · `SQLite` · `扣子工作流` · `数据清洗与指标口径设计` · `Node.js` · `Playwright` · `Git / GitHub Actions`
 
 #### 📌 现在在做
 
-- 补 60 秒演示视频与更多失败路径的回归用例
-- 把语义层（8 个指标口径 + 中英别名字典）整理成可复用配置
+- 给两个项目补演示 GIF（控制台启停 / 断点续跑）
+- 把语义层（8 个指标口径 + 中英别名词典）整理成可复用配置
 
 ---
 
